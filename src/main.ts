@@ -1,4 +1,20 @@
-import { createApp } from 'vue'
-import App from './App.vue'
+import "@/infrastructure/presentation/styles/colors.css";
+import "@/infrastructure/presentation/styles/base.css";
 
-createApp(App).mount('#app')
+import { createPinia } from "pinia";
+import { createApp } from "vue";
+import App from "./App.vue";
+import { i18n } from "@/infrastructure/presentation/i18n";
+import { router } from "@/infrastructure/presentation/router";
+import { useLocaleStore } from "@/infrastructure/stores/locale";
+
+const app = createApp(App);
+
+app.use(createPinia());
+app.use(i18n);
+app.use(router);
+
+const localeStore = useLocaleStore();
+localeStore.initLocale();
+
+app.mount("#app");

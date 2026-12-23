@@ -6,11 +6,14 @@ export const en = {
   app: {
     name: "Kanban",
   },
-  header: {
+  sidebar: {
     homeLink: "Kanban — my boards",
     navLabel: "Main menu",
     boards: "My boards",
     settings: "Settings",
+    menu: "Menu",
+    openMenu: "Open menu",
+    closeMenu: "Close menu",
   },
   boards: {
     title: "My boards",

@@ -7,11 +7,14 @@ export const ptBR: MessageSchema = {
   app: {
     name: "Kanban",
   },
-  header: {
+  sidebar: {
     homeLink: "Kanban — meus quadros",
     navLabel: "Menu principal",
     boards: "Meus quadros",
     settings: "Configurações",
+    menu: "Menu",
+    openMenu: "Abrir menu",
+    closeMenu: "Fechar menu",
   },
   boards: {
     title: "Meus quadros",

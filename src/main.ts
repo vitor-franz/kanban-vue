@@ -1,3 +1,5 @@
+import "@fontsource-variable/inter";
+import "@fontsource-variable/space-grotesk";
 import "@/infrastructure/presentation/styles/colors.css";
 import "@/infrastructure/presentation/styles/base.css";
 

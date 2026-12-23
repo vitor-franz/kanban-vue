@@ -7,11 +7,14 @@ export const es: MessageSchema = {
   app: {
     name: "Kanban",
   },
-  header: {
+  sidebar: {
     homeLink: "Kanban — mis tableros",
     navLabel: "Menú principal",
     boards: "Mis tableros",
     settings: "Configuración",
+    menu: "Menú",
+    openMenu: "Abrir menú",
+    closeMenu: "Cerrar menú",
   },
   boards: {
     title: "Mis tableros",

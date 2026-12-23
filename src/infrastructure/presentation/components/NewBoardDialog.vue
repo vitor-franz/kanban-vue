@@ -19,6 +19,9 @@ interface NewBoardDialogEmits {
   created: [];
 }
 
+/**
+ * Sends the dialog's events to the parent.
+ */
 const emit = defineEmits<NewBoardDialogEmits>();
 
 const { t } = useI18n();
